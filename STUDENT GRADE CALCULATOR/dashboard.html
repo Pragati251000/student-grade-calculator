@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Grade Calculator - Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-bg dashboard-page">
+        <main class="dashboard-shell">
+            <section class="card dashboard-card">
+                <div class="dashboard-header">
+                    <div>
+                        <h1>Welcome, <span id="welcomeName">Student</span></h1>
+                        <p>Use the grade calculator to track performance across every subject.</p>
+                    </div>
+                    <button id="logoutButton" class="btn btn-secondary">Logout</button>
+                </div>
+
+                <div class="grade-grid">
+                    <section class="card mini-card stats-card">
+                        <h2>Student Summary</h2>
+                        <div class="stats-row">
+                            <div>
+                                <label>Total Subjects</label>
+                                <p id="subjectCount">0</p>
+                            </div>
+                            <div>
+                                <label>Average</label>
+                                <p id="averageMark">0</p>
+                            </div>
+                        </div>
+                        <div class="stats-row">
+                            <div>
+                                <label>Grade</label>
+                                <p id="gradeLetter">F</p>
+                            </div>
+                            <div>
+                                <label>Status</label>
+                                <p id="passStatus">Fail</p>
+                            </div>
+                        </div>
+                        <div class="progress-wrapper">
+                            <div class="progress-title">
+                                <span>Percentage</span>
+                                <span id="percentageMark">0%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div id="progressBar" class="progress-bar"></div>
+                            </div>
+                        </div>
+                        <p class="improvement-text" id="improvementMessage">Enter valid marks to see improvement suggestions.</p>
+                    </section>
+
+                    <section class="card mini-card review-card">
+                        <h2>Top / Bottom</h2>
+                        <p><strong>Highest:</strong> <span id="highestSubject">N/A</span></p>
+                        <p><strong>Lowest:</strong> <span id="lowestSubject">N/A</span></p>
+                        <p><strong>Total Obtained:</strong> <span id="totalMarks">0</span></p>
+                        <p><strong>Total Max:</strong> <span id="totalMaxMarks">0</span></p>
+                    </section>
+                </div>
+
+                <section class="card input-card">
+                    <div class="section-title">
+                        <h2>Subject Inputs</h2>
+                        <button id="addSubjectButton" class="btn btn-outline">Add More Subject</button>
+                    </div>
+
+                    <div class="tab-container">
+                        <button class="tab-button active" data-max="10">Out of 10</button>
+                        <button class="tab-button" data-max="20">Out of 20</button>
+                        <button class="tab-button" data-max="50">Out of 50</button>
+                        <button class="tab-button" data-max="100">Out of 100</button>
+                    </div>
+
+                    <form id="subjectContainer" class="subject-list" novalidate>
+                        <!-- Dynamic subject rows go here -->
+                    </form>
+
+                    <div class="action-bar">
+                        <button id="saveResultsButton" class="btn btn-primary">Save Results</button>
+                        <button id="resetButton" class="btn btn-secondary">Reset</button>
+                    </div>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

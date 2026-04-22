@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Grade Calculator - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-bg login-page">
+        <main class="card card-center">
+            <div class="card-header">
+                <div class="icon-circle">🔐</div>
+                <h1>Student Grade Calculator</h1>
+                <p>Enter your name and 6-digit access code to continue.</p>
+            </div>
+
+            <form id="loginForm" class="form-grid" novalidate>
+                <label class="input-label">
+                    Full Name
+                    <input id="userName" type="text" placeholder="Your full name" required />
+                    <span class="error-message" id="nameError"></span>
+                </label>
+
+                <label class="input-label">
+                    6-digit Code
+                    <input id="userCode" type="text" inputmode="numeric" pattern="\\d{6}" placeholder="123456"
+                        maxlength="6" required />
+                    <span class="error-message" id="codeError"></span>
+                </label>
+
+                <button type="submit" class="btn btn-primary btn-full">Login</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
